@@ -41,8 +41,7 @@
 - **Data Synthesis:** Integrates live DuckDuckGo search data seamlessly into AI responses.
 - **Document Handling:** Reads PDF/DOCX/TXT files and can generate professional DOCX reports from scratch.
 
-<!-- 2. FOTOĞRAF YERİ: AI SOHBET ÖRNEĞİ -->
-> *<div align="center"><img src="https://via.placeholder.com/600x250/1a1a1a/ffffff?text=+[Insert+AI+Chat+Screenshot+Here]+" width="80%"></div>*
+
 
 </details>
 
@@ -54,8 +53,6 @@
 - **Total Customization:** 10 artistic styles (Cyberpunk, Anime, Cinematic, etc.) and 5 aspect ratios.
 - **Advanced Tools:** Generate variations, compare styles side-by-side, and apply negative prompts.
 
-<!-- 3. FOTOĞRAF YERİ: GÖRSEL ÜRETİM ÖRNEĞİ -->
-> *<div align="center"><img src="https://via.placeholder.com/600x250/1a1a1a/ffffff?text=+[Insert+Image+Generation+Example+Here]+" width="80%"></div>*
 
 </details>
 
