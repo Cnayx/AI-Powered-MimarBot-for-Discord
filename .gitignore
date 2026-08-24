@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════
-# ENVIRONMENT VARIABLES (API KEYS - NEVER SHARE!)
+# API KEYS - NEVER SHARE!
 # ═══════════════════════════════════════════
 .env
 .env.local
@@ -58,7 +58,7 @@ backup/
 *.rar
 
 # ═══════════════════════════════════════════
-# FFMPEG (DO NOT UPLOAD - User installs separately)
+# FFMPEG 
 # ═══════════════════════════════════════════
 ffmpeg.exe
 ffprobe.exe
