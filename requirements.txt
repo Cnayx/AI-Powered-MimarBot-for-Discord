@@ -1,0 +1,15 @@
+discord.py
+python-dotenv
+aiohttp
+yt-dlp
+PyNaCl
+duckduckgo-search
+youtube-transcript-api
+PyPDF2
+python-docx
+Pillow
+requests
+google-genai
+openai
+colorama
+groq
