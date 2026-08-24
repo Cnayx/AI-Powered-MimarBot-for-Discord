@@ -278,7 +278,7 @@ async def _groq_llama(prompt: str, system_instruction: str = None) -> str:
         messages.append({"role": "user", "content": prompt})
         
         response = await groq_client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-120b",
             messages=messages,
             max_tokens=2000,
             temperature=0.7
